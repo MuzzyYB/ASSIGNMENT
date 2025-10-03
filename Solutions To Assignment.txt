@@ -1,0 +1,18 @@
+Solutions To Assignment:
+
+1a: Static website: This is a type of website made up of fixed contents, it's less interactive or dynamic, it doesn't use a database and each page is coded in HTML.
+1b: Dynamic website: This is a type of website that can display different content to different users based on their interactions, preferences, or login status. A dynamic website is a website that generates content in real time using PHP, Python, Or JavaScript.
+ 
+2: (i) Git can be used fully offline on your local computer while GitHub requires internet access since it's a remote service to store, share, and collaborate on Git repositories.
+(ii) Git manages the actual version control operations (commit, branch, merge, revert) on your local machine. While GitHub provides a web interface and remote repository hosting, plus features like code reviews, CI/CD intergrations, project management.
+(iii) Git is a distributed version control system software you install locally to track changes in your code and manage branches. While GitHub is a cloud-based platform built on top of Git that hots Git repositories and provides collaboration tools.
+
+3: Block-level elements are elements that stand alone in a web page that is there can't be two elements of the same line on the web page while inline elements can contain two or more other elements at the same line on the web page.
+
+4a: Version control is a way or system that keeps tracks of every change we make in our code. As a developer in front end when working with a team it helps multiple developers work on the same project without overwriting each other's changes.
+4b: To make changes, test locally. Commit your changes e.g git add . , git commit -m "First Commit"
+
+
+5: Examples Of Block level Elements: <form>, <p>, <h1>-<h6>, <ul>, <ol>, <li>, <section>, <article>, <nav>, <footer>
+Examples Of Inline Elements: <b>, <a>, <strong>, <em>, <img>, <br>, <input>, <label>, <abbr>, <code>
+
